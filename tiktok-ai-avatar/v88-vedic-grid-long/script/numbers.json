@@ -1,0 +1,187 @@
+{
+ "A": {
+  "dob": "24 07 1990",
+  "day": 24,
+  "month": 7,
+  "year": 1990,
+  "dateDigits": [
+   2,
+   4,
+   7,
+   9,
+   0
+  ],
+  "droppedZeros": 1,
+  "moolank": 6,
+  "moolankAdded": true,
+  "bhagyank": 5,
+  "bhagyankDigits": [
+   2,
+   4,
+   7,
+   1,
+   9,
+   9,
+   0
+  ],
+  "bhagyankSum": 32,
+  "gridDigits": [
+   2,
+   4,
+   7,
+   9,
+   6,
+   5
+  ],
+  "counts": {
+   "1": 0,
+   "2": 1,
+   "3": 0,
+   "4": 1,
+   "5": 1,
+   "6": 1,
+   "7": 1,
+   "8": 0,
+   "9": 1
+  },
+  "missing": [
+   1,
+   3,
+   8
+  ],
+  "repeated": {},
+  "yogas": [
+   "VENUS_MOON",
+   "VENUS_KETU_MERCURY"
+  ]
+ },
+ "B": {
+  "dob": "06 11 1975",
+  "day": 6,
+  "month": 11,
+  "year": 1975,
+  "dateDigits": [
+   6,
+   1,
+   1,
+   7,
+   5
+  ],
+  "droppedZeros": 0,
+  "moolank": 6,
+  "moolankAdded": false,
+  "bhagyank": 3,
+  "bhagyankDigits": [
+   6,
+   1,
+   1,
+   1,
+   9,
+   7,
+   5
+  ],
+  "bhagyankSum": 30,
+  "gridDigits": [
+   6,
+   1,
+   1,
+   7,
+   5,
+   3
+  ],
+  "counts": {
+   "1": 2,
+   "2": 0,
+   "3": 1,
+   "4": 0,
+   "5": 1,
+   "6": 1,
+   "7": 1,
+   "8": 0,
+   "9": 0
+  },
+  "missing": [
+   2,
+   4,
+   8,
+   9
+  ],
+  "repeated": {
+   "1": 2
+  },
+  "yogas": [
+   "JUPITER_SUN",
+   "SUN_KETU",
+   "VENUS_KETU_MERCURY"
+  ]
+ },
+ "layout": [
+  [
+   3,
+   1,
+   9
+  ],
+  [
+   6,
+   7,
+   5
+  ],
+  [
+   2,
+   8,
+   4
+  ]
+ ],
+ "planets": {
+  "1": "Sun",
+  "2": "Moon",
+  "3": "Jupiter",
+  "4": "Rahu",
+  "5": "Mercury",
+  "6": "Venus",
+  "7": "Ketu",
+  "8": "Saturn",
+  "9": "Mars"
+ },
+ "yogaRules": {
+  "JUPITER_SUN": {
+   "name": "Jupiter-Sun",
+   "present": [
+    3,
+    1
+   ],
+   "missing": [
+    9
+   ]
+  },
+  "VENUS_MOON": {
+   "name": "Venus-Moon",
+   "present": [
+    6,
+    2
+   ],
+   "missing": [
+    3
+   ]
+  },
+  "SUN_KETU": {
+   "name": "Sun-Ketu",
+   "present": [
+    1,
+    7
+   ],
+   "missing": [
+    8
+   ]
+  },
+  "VENUS_KETU_MERCURY": {
+   "name": "Venus-Ketu-Mercury (full)",
+   "present": [
+    6,
+    7,
+    5
+   ],
+   "missing": []
+  }
+ }
+}

@@ -158,3 +158,16 @@ tiktok-ai-avatar/v87-personal-year-long/thumbnail/snapshots/
 !tiktok-ai-avatar/v87-personal-year-long/YOUTUBE.md
 !tiktok-ai-avatar/v87-personal-year-long/V87.srt
 tiktok-ai-avatar/v87-personal-year-long/script/sfx_cues.json
+
+# V88 (YouTube long form, 4K): same whitelist as V86/V87.
+tiktok-ai-avatar/v88-vedic-grid-long/*
+!tiktok-ai-avatar/v88-vedic-grid-long/script/
+!tiktok-ai-avatar/v88-vedic-grid-long/composition/
+tiktok-ai-avatar/v88-vedic-grid-long/composition/assets/
+tiktok-ai-avatar/v88-vedic-grid-long/composition/snapshots/
+!tiktok-ai-avatar/v88-vedic-grid-long/thumbnail/
+tiktok-ai-avatar/v88-vedic-grid-long/thumbnail/assets/
+tiktok-ai-avatar/v88-vedic-grid-long/thumbnail/snapshots/
+!tiktok-ai-avatar/v88-vedic-grid-long/YOUTUBE.md
+!tiktok-ai-avatar/v88-vedic-grid-long/V88.srt
+tiktok-ai-avatar/v88-vedic-grid-long/script/sfx_cues.json

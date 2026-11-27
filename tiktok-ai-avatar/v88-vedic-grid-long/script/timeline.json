@@ -1,0 +1,313 @@
+{
+ "total": 316.935,
+ "segments": [
+  {
+   "id": "c1a",
+   "ch": "The empty seats",
+   "start": 0.15,
+   "dur": 6.56,
+   "text": "Your birth date leaves some numbers out. And in Vedic numerology, the empty seats in your grid say as much as the full ones."
+  },
+  {
+   "id": "c1b",
+   "ch": "The empty seats",
+   "start": 6.99,
+   "dur": 6.716,
+   "text": "The Vedic grid is a three by three box. Each of the nine numbers has its own seat, and your date decides which seats are filled."
+  },
+  {
+   "id": "c1c",
+   "ch": "The empty seats",
+   "start": 13.986,
+   "dur": 9.493,
+   "text": "In this lesson you'll learn how to build your grid, what missing and repeated numbers mean, the yogas that form when numbers sit together, three common mistakes, and how to draw your own."
+  },
+  {
+   "id": "c2a",
+   "ch": "Build your grid",
+   "start": 26.26,
+   "dur": 5.661,
+   "text": "Your grid is made from three things. The digits of your birth date, your Moolank, and your Bhagyank."
+  },
+  {
+   "id": "c2b",
+   "ch": "Build your grid",
+   "start": 32.201,
+   "dur": 10.444,
+   "text": "Take the day, the month, and only the last two digits of the year. Leave the nineteen or the twenty out. And drop every zero. A zero has no seat."
+  },
+  {
+   "id": "c2c",
+   "ch": "Build your grid",
+   "start": 42.924,
+   "dur": 9.802,
+   "text": "Let's build one. Born on the twenty-fourth of July, nineteen ninety. That gives two, four, seven, nine, and a zero. The zero goes. So two, four, seven and nine."
+  },
+  {
+   "id": "c2d",
+   "ch": "Build your grid",
+   "start": 53.007,
+   "dur": 8.262,
+   "text": "Next, the Moolank. Two plus four is six. Because this person was born on a two-digit day, the six is added to the grid."
+  },
+  {
+   "id": "c2e",
+   "ch": "Build your grid",
+   "start": 61.549,
+   "dur": 9.37,
+   "text": "Then the Bhagyank, the whole date added up. Two, four, seven, one, nine, nine, zero. That's thirty-two. Three plus two is five. The five goes in too."
+  },
+  {
+   "id": "c2f",
+   "ch": "Build your grid",
+   "start": 71.199,
+   "dur": 5.387,
+   "text": "So this grid holds six numbers. Two, four, seven, nine, six and five."
+  },
+  {
+   "id": "c3a",
+   "ch": "The nine seats",
+   "start": 79.366,
+   "dur": 9.806,
+   "text": "Now place them. The Vedic grid has a fixed layout. Top row: three, one, nine. Middle row: six, seven, five. Bottom row: two, eight, four."
+  },
+  {
+   "id": "c3b",
+   "ch": "The nine seats",
+   "start": 89.452,
+   "dur": 11.131,
+   "text": "Each seat belongs to a planet. One is the Sun, two the Moon, three Jupiter, four Rahu, five Mercury, six Venus, seven Ketu, eight Saturn, and nine Mars."
+  },
+  {
+   "id": "c3c",
+   "ch": "The nine seats",
+   "start": 100.863,
+   "dur": 7.996,
+   "text": "For our example, six, seven and five fill the whole middle row. Nine sits top right. Two and four sit at the bottom corners."
+  },
+  {
+   "id": "c3d",
+   "ch": "The nine seats",
+   "start": 109.139,
+   "dur": 3.705,
+   "text": "And three seats stay empty. One, three and eight."
+  },
+  {
+   "id": "c4a",
+   "ch": "Missing numbers",
+   "start": 115.624,
+   "dur": 5.677,
+   "text": "Those are the missing numbers. One, the Sun. Three, Jupiter. And eight, Saturn."
+  },
+  {
+   "id": "c4b",
+   "ch": "Missing numbers",
+   "start": 121.581,
+   "dur": 8.009,
+   "text": "A missing number isn't a flaw. It's a planet with no seat in your grid, so its qualities don't arrive on their own. They're the ones you build on purpose."
+  },
+  {
+   "id": "c4c",
+   "ch": "Missing numbers",
+   "start": 129.87,
+   "dur": 5.385,
+   "text": "Almost everyone has missing numbers. A date only has so many digits, and there are nine seats to fill."
+  },
+  {
+   "id": "c5a",
+   "ch": "Repeated numbers",
+   "start": 138.034,
+   "dur": 6.027,
+   "text": "Now the opposite. A number that shows up more than once gets louder. Its planet has more say in the grid."
+  },
+  {
+   "id": "c5b",
+   "ch": "Repeated numbers",
+   "start": 144.342,
+   "dur": 8.043,
+   "text": "Second example. Born on the sixth of November, nineteen seventy-five. Six, one, one, seven, five. The one appears twice."
+  },
+  {
+   "id": "c5c",
+   "ch": "Repeated numbers",
+   "start": 152.664,
+   "dur": 9.771,
+   "text": "This person was born on a one-digit day, so their Moolank, six, is already in the date. It is not added again. Their Bhagyank is thirty, so three. The three goes in."
+  },
+  {
+   "id": "c5d",
+   "ch": "Repeated numbers",
+   "start": 162.715,
+   "dur": 8.325,
+   "text": "Their grid: two ones, and a three, five, six and seven. The Sun appears twice. Two, four, eight and nine are missing."
+  },
+  {
+   "id": "c6a",
+   "ch": "Yogas",
+   "start": 173.82,
+   "dur": 10.266,
+   "text": "Now the part most guides skip. Yogas. A yoga is a combination. Certain numbers sit in your grid together, and for most yogas, one specific number has to be missing."
+  },
+  {
+   "id": "c6b",
+   "ch": "Yogas",
+   "start": 184.366,
+   "dur": 9.878,
+   "text": "Back to our first example. Six and two are both there, and three is missing. That forms the Venus Moon yoga. Emotional and creative, an artistic mind."
+  },
+  {
+   "id": "c6c",
+   "ch": "Yogas",
+   "start": 194.524,
+   "dur": 8.933,
+   "text": "And six, seven and five fill a whole row. That's the Venus Ketu Mercury yoga. Business-minded, a love of music and art, good with words."
+  },
+  {
+   "id": "c6d",
+   "ch": "Yogas",
+   "start": 203.737,
+   "dur": 9.342,
+   "text": "The second example has three yogas. A one and a three, with no nine. That's called Sun Jupiter. Learning. Respect. Success that comes after hard work."
+  },
+  {
+   "id": "c6e",
+   "ch": "Yogas",
+   "start": 213.359,
+   "dur": 9.817,
+   "text": "One and seven, with eight missing, is Sun Ketu. Two lucky numbers together, often with early earnings. And six, seven, five again makes the full middle row."
+  },
+  {
+   "id": "c6f",
+   "ch": "Yogas",
+   "start": 223.455,
+   "dur": 6.669,
+   "text": "Some yogas in the old texts are heavy. A yoga describes a tendency. It is not a verdict on who you are."
+  },
+  {
+   "id": "c7a",
+   "ch": "Three common mistakes",
+   "start": 232.904,
+   "dur": 3.053,
+   "text": "So where do people go wrong? Three places."
+  },
+  {
+   "id": "c7b",
+   "ch": "Three common mistakes",
+   "start": 236.237,
+   "dur": 14.485,
+   "text": "Mistake one. Adding the Moolank twice. Born on a one-digit day, or on the tenth, twentieth or thirtieth? Then your Moolank is already in your date. For the sixth of November, adding it again would make a second six that isn't yours."
+  },
+  {
+   "id": "c7c",
+   "ch": "Three common mistakes",
+   "start": 251.002,
+   "dur": 9.254,
+   "text": "Mistake two. Forgetting the Bhagyank. In our first example, the five only comes from the Bhagyank. Leave it out, and the whole Venus Ketu Mercury row disappears."
+  },
+  {
+   "id": "c7d",
+   "ch": "Three common mistakes",
+   "start": 260.535,
+   "dur": 10.174,
+   "text": "Mistake three. Ignoring the missing number. Venus Moon needs three to be empty. If a three were in that grid, the yoga would not form. Always check what's missing, not just what's there."
+  },
+  {
+   "id": "c8a",
+   "ch": "Draw yours",
+   "start": 273.489,
+   "dur": 3.156,
+   "text": "Here's yours, step by step. Pause if you need to."
+  },
+  {
+   "id": "c8b",
+   "ch": "Draw yours",
+   "start": 276.925,
+   "dur": 11.83,
+   "text": "Write down your day, your month and the last two digits of your year. Drop the zeros. Add your Moolank, unless it's already in your date. Add your Bhagyank. Place each number in its seat, and see which seats stay empty."
+  },
+  {
+   "id": "c8c",
+   "ch": "Draw yours",
+   "start": 289.035,
+   "dur": 9.677,
+   "text": "Or let the free calculator do it. Go to numevix dot com slash try. It draws your grid, lists your missing numbers, and tells you how many yogas you have."
+  },
+  {
+   "id": "c8d",
+   "ch": "Draw yours",
+   "start": 298.992,
+   "dur": 5.73,
+   "text": "Then comment your birth date below. Day, month, year. And tell me which seats in your grid are empty."
+  },
+  {
+   "id": "c8e",
+   "ch": "Draw yours",
+   "start": 305.002,
+   "dur": 6.933,
+   "text": "And if you want each yoga in your grid explained in words, make a free account at numevix dot com and open your AI reading."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "The empty seats",
+   "start": 0.0,
+   "card": null
+  },
+  {
+   "title": "Build your grid",
+   "start": 23.96,
+   "card": [
+    23.96,
+    26.16
+   ]
+  },
+  {
+   "title": "The nine seats",
+   "start": 77.066,
+   "card": [
+    77.066,
+    79.266
+   ]
+  },
+  {
+   "title": "Missing numbers",
+   "start": 113.324,
+   "card": [
+    113.324,
+    115.524
+   ]
+  },
+  {
+   "title": "Repeated numbers",
+   "start": 135.734,
+   "card": [
+    135.734,
+    137.934
+   ]
+  },
+  {
+   "title": "Yogas",
+   "start": 171.52,
+   "card": [
+    171.52,
+    173.72
+   ]
+  },
+  {
+   "title": "Three common mistakes",
+   "start": 230.604,
+   "card": [
+    230.604,
+    232.804
+   ]
+  },
+  {
+   "title": "Draw yours",
+   "start": 271.189,
+   "card": [
+    271.189,
+    273.389
+   ]
+  }
+ ]
+}
