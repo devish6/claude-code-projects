@@ -19,6 +19,6 @@ tests = [
 if __name__ == "__main__":
   for name, h, p in tests:
     out = []
-    for per (S.TRAIN, S.TEST):
+    for per in (S.TRAIN, S.TEST):
         c, hl = S.run(p, h, *per); st = S.stats(c, hl); out.append(f"{st['cagr']*100:6.1f}% mdd{st['mdd']*100:6.1f}%")
     print(f"{name:46} train {out[0]}   test {out[1]}")

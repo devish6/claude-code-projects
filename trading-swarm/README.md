@@ -31,3 +31,19 @@ python3 bias_check.py      # leaders re-run without hindsight-picked winners
 ## What would make this trustworthy
 A point-in-time universe (index members *as of* each date, including companies that were later
 delisted) and live paper trading forward from today.
+
+## $100 start + $100/month (project.py)
+Backtest 2019 – Nov 2026, with $9,500 deposited:
+- S&P 500 held: $18.0k
+- TSX 60 held: $17.9k
+- Momentum top5 H6, hindsight removed: $20.3k
+- The hindsight-inflated "winners": $26.7k–$49.6k
+
+Monte Carlo medians at 10 years ($12.1k deposited):
+- S&P 500: $29k
+- Momentum top5 H6, hindsight removed: $26k
+- Momentum top1, ETFs only: $25k
+- TSX 60: $20k
+
+These projections assume 2011–2026 repeats. That was an unusually strong stretch for the S&P (about 15%/yr, against roughly 10% long-run).
+They are nominal CAD, before tax and inflation.
