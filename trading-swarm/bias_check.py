@@ -16,8 +16,9 @@ tests = [
  ("Mom top5+trend H6 ETFs only", 6, S.with_trend_filter(S.rank_pick(ETF_ONLY, S.mom12, 5))),
  ("Random 5 H6       minus hindsight", 6, S.random_pick(ALL_NO, 5)),
 ]
-for name, h, p in tests:
+if __name__ == "__main__":
+  for name, h, p in tests:
     out = []
-    for per in (S.TRAIN, S.TEST):
+    for per (S.TRAIN, S.TEST):
         c, hl = S.run(p, h, *per); st = S.stats(c, hl); out.append(f"{st['cagr']*100:6.1f}% mdd{st['mdd']*100:6.1f}%")
     print(f"{name:46} train {out[0]}   test {out[1]}")
