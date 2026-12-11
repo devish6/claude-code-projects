@@ -1,0 +1,83 @@
+1
+00:00:00,000 --> 00:00:02,400
+One line on this board is wrong.
+
+2
+00:00:02,400 --> 00:00:04,600
+Find it before the red pen does.
+
+3
+00:00:04,600 --> 00:00:06,140
+Line one. Moolank:
+
+4
+00:00:06,140 --> 00:00:07,720
+Two plus nine is eleven.
+
+5
+00:00:07,720 --> 00:00:09,080
+One plus one is two.
+
+6
+00:00:09,080 --> 00:00:10,400
+The Moon.
+
+7
+00:00:10,400 --> 00:00:13,320
+Line two. Bhagyank: add up every digit.
+
+8
+00:00:13,320 --> 00:00:14,240
+Thirty-six.
+
+9
+00:00:14,240 --> 00:00:15,440
+Three plus six is nine.
+
+10
+00:00:15,440 --> 00:00:16,680
+Mars.
+
+11
+00:00:16,680 --> 00:00:17,520
+Found it?
+
+12
+00:00:20,000 --> 00:00:23,080
+Line two. 2, 9, 1, 1, 1, 9, 9, 5.
+
+13
+00:00:23,080 --> 00:00:25,400
+That's thirty-seven, not thirty-six.
+
+14
+00:00:25,400 --> 00:00:27,400
+Thirty-seven, ten, one.
+
+15
+00:00:27,400 --> 00:00:28,520
+Bhagyank one.
+
+16
+00:00:28,520 --> 00:00:30,440
+The Sun, not Mars.
+
+17
+00:00:30,440 --> 00:00:32,420
+One digit, and a different planet.
+
+18
+00:00:32,420 --> 00:00:33,840
+Maybe that's why the number someone gave
+
+19
+00:00:33,840 --> 00:00:35,600
+you never felt like yours.
+
+20
+00:00:35,600 --> 00:00:39,960
+Every digit, added up for you: numevix.com/2
+
+21
+00:00:39,960 --> 00:00:41,380
+Comment the line you caught.

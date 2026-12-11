@@ -1,0 +1,1 @@
+numevix.com/2 — every digit added up for you, free. One line on this board is wrong. Born 29 11 1995: the Bhagyank adds to 37, not 36. 37 → 10 → 1, the Sun, not Mars. One digit, a different planet. Comment the line you caught 👇 #numerology #vedicnumerology #moolank #bhagyank #spotthemistake #numevix

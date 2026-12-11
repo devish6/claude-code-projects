@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=__W__, height=__H__" />
+    <title>V89 — Spot the Mistake (reel, 4K vertical)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!-- Real faces only — never a generic keyword (V68: ui-monospace became a sans). -->
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Gochi+Hand&family=Caveat:wght@700&display=swap" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <style>
+      /* ─────────────────────────────────────────────────────────────
+         V89 — SPOT THE MISTAKE, the first /numvids reel on the /long-form pipeline.
+         A worked solution on a daylight whiteboard, one sum wrong (36 for 37).
+         The viewer hunts it before the red marker does; the planet flips Mars → Sun.
+         V1 picture only: voice, bed and SFX are cut on top in FilmCraft.
+         TRUE 4K VERTICAL: #root is 2160x3840; everything is authored in 1080x1920
+         units inside #canvas at scale(2), the long-form template's trick turned on its side.
+         Every number is re-derived here and asserted against script/numbers.json (engine).
+         ───────────────────────────────────────────────────────────── */
+      :root { --wall: #eee4d2; --ink: #1c1a26; --blue: #1f4fa8; --mk: #1b1b1b; --red: #d8322b; --hl: rgba(255, 221, 64, .55); --dim: rgba(28,26,38,.55); }
+      * { box-sizing: border-box; }
+      body { margin: 0; background: var(--wall); }
+      #root { position: relative; width: 2160px; height: 3840px; overflow: hidden; background: var(--wall); }
+      #canvas { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; transform: scale(2); transform-origin: 0 0; overflow: hidden;
+                font-family: "Bricolage Grotesque", sans-serif; color: var(--ink);
+                background: radial-gradient(900px 700px at 15% 8%, rgba(255,255,255,.85), rgba(255,255,255,0) 70%),
+                            linear-gradient(180deg, #f2e9d8 0%, #e6d8bf 100%); }
+      /* soft window light falling across the wall */
+      #light { position: absolute; inset: 0; background: linear-gradient(115deg, rgba(255,255,255,0) 30%, rgba(255,255,255,.35) 42%, rgba(255,255,255,0) 54%); }
+      #top { position: absolute; left: 70px; right: 70px; top: 150px; height: 300px; }
+      .tt { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: center; gap: 14px; opacity: 0; }
+      .t1 { font-weight: 800; font-size: 78px; line-height: 1.02; letter-spacing: -.01em; }
+      .t2 { font-weight: 600; font-size: 44px; line-height: 1.2; color: var(--dim); }
+      .red { color: var(--red); } .blue { color: var(--blue); }
+      /* the whiteboard */
+      #board { position: absolute; left: 44px; top: 470px; width: 992px; height: 1090px; border-radius: 14px;
+               background: linear-gradient(160deg, #ffffff 0%, #f6f7f4 55%, #eef0ec 100%);
+               border: 16px solid #b8bcc3; box-shadow: 0 28px 60px rgba(60,45,20,.28), inset 0 0 0 2px rgba(0,0,0,.05); }
+      #board::after { content: ""; position: absolute; inset: 0; border-radius: 4px; pointer-events: none;
+                      background: linear-gradient(120deg, rgba(255,255,255,0) 20%, rgba(255,255,255,.6) 30%, rgba(255,255,255,0) 40%); }
+      #tray { position: absolute; left: 150px; top: 1560px; width: 780px; height: 26px; border-radius: 0 0 10px 10px; background: linear-gradient(180deg, #a9adb4, #8d9199);
+              box-shadow: 0 10px 18px rgba(60,45,20,.25); }
+      .pen { position: absolute; top: 1548px; height: 22px; width: 170px; border-radius: 11px; }
+      #bd { position: absolute; left: 50px; right: 50px; top: 40px; bottom: 30px; font-family: "Gochi Hand", cursive; color: var(--mk); }
+      .head { font-size: 92px; color: var(--blue); white-space: nowrap; margin-bottom: 26px; }
+      .item { position: relative; margin-bottom: 44px; }
+      .lab { display: flex; align-items: center; gap: 18px; font-size: 58px; color: var(--blue); }
+      .lab i { font-style: normal; display: inline-flex; width: 64px; height: 64px; border-radius: 50%; border: 4px solid var(--blue); align-items: center; justify-content: center; font-size: 42px; }
+      .row { position: relative; z-index: 0; font-size: 84px; line-height: 1.22; white-space: nowrap; padding-left: 82px; width: fit-content; }
+      .hl { position: absolute; left: 70px; right: -16px; top: 10%; bottom: 6%; background: var(--hl); border-radius: 10px; transform-origin: 0 50%; transform: scaleX(0); z-index: -1; }
+      .rm { font-family: "Caveat", cursive; font-weight: 700; color: var(--red); position: absolute; white-space: nowrap; opacity: 0; }
+      .strike { position: absolute; height: 6px; background: var(--red); border-radius: 3px; transform-origin: 0 50%; transform: scaleX(0); }
+      svg.draw { position: absolute; overflow: visible; pointer-events: none; }
+      svg.draw path { fill: none; stroke: var(--red); stroke-width: 6; stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: 1; }
+      .tick { position: absolute; font-family: "Caveat", cursive; font-weight: 700; font-size: 96px; color: #2e8b4e; opacity: 0; }
+      /* countdown */
+      #count { position: absolute; right: 70px; top: 170px; width: 230px; height: 230px; border-radius: 50%; background: var(--red); color: #fff;
+               display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 150px; opacity: 0; box-shadow: 0 14px 40px rgba(216,50,43,.35); }
+      /* end card */
+      #end { position: absolute; left: 30px; right: 30px; top: 456px; height: 1120px; border-radius: 34px; background: #fffdf8; opacity: 0;
+             box-shadow: 0 30px 80px rgba(60,45,20,.35); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 34px; text-align: center; padding: 0 60px; }
+      #end .k { font-weight: 800; font-size: 40px; letter-spacing: .16em; text-transform: uppercase; color: var(--dim); }
+      #end .u { font-weight: 800; font-size: 118px; color: var(--red); white-space: nowrap; letter-spacing: -.02em; }
+      #end .c { font-family: "Gochi Hand", cursive; font-size: 66px; color: var(--blue); }
+      #brand { position: absolute; left: 0; right: 0; top: 1610px; text-align: center; font-weight: 800; font-size: 34px; letter-spacing: .06em; color: rgba(28,26,38,.5); }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="v89reel" data-start="0" data-width="__W__" data-height="__H__" data-duration="__TOTAL__">
+      <div id="canvas">
+        <div id="light"></div>
+        <div id="top"></div>
+        <div id="count"></div>
+        <div id="board"><div id="bd"></div></div>
+        <div id="tray"></div>
+        <div class="pen" style="left:230px;background:#22242a"></div><div class="pen" style="left:430px;background:#b5231e"></div><div class="pen" style="left:630px;background:#1f4fa8"></div>
+        <div id="brand">numevix.com</div>
+        <div id="end"></div>
+      </div>
+    </div>
+
+    <script>
+      window.__timelines = window.__timelines || {};
+      (() => {
+        // Everything inside this IIFE: a global `top`/`name`/`status` collides with window.* and blanks the render (V76, V79).
+        const DATA = __DATA__;
+        const DUR = DATA.total, N = DATA.N;
+        const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+        const ease = (x) => 1 - Math.pow(1 - x, 3);
+        const assert = (c, m) => { if (!c) throw new Error("ASSERT " + m); };
+        const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
+        const dsum = (n) => String(n).split("").map(Number).reduce((a, b) => a + b, 0);
+        const chain = (n) => { const c = [n]; while (n > 9) { n = dsum(n); c.push(n); } return c; };
+        const PL = { 1: "Sun", 2: "Moon", 3: "Jupiter", 4: "Rahu", 5: "Mercury", 6: "Venus", 7: "Ketu", 8: "Saturn", 9: "Mars" };
+
+        // ── the numbers, again, against the engine ──
+        const DIG = "29111995".split("").map(Number), SUM = DIG.reduce((a, b) => a + b, 0);
+        const MC = chain(29), BC = chain(SUM), WC = chain(SUM - 1);
+        assert(same(DIG, N.digits) && SUM === N.sum && SUM === 37, "digits/sum");
+        assert(same(MC, N.moolankChain) && MC.at(-1) === N.moolank && PL[N.moolank] === N.moolankPlanet && N.moolankPlanet === "Moon", "moolank");
+        assert(same(BC, N.bhagyankChain) && BC.at(-1) === N.bhagyank && PL[N.bhagyank] === N.bhagyankPlanet && N.bhagyankPlanet === "Sun", "bhagyank");
+        assert(same(WC, N.wrongChain) && N.wrongSum === 36 && PL[WC.at(-1)] === N.wrongPlanet && N.wrongPlanet === "Mars", "the slip");
+
+        const seg = Object.fromEntries(DATA.segs.map((s) => [s.id, s]));
+        for (const id of ["h1", "s2", "s3", "s5", "s6", "s7", "s8", "s9"]) assert(seg[id], "segment " + id);
+        const at = (id, f = 0) => seg[id].start + f * seg[id].dur;     // a moment inside a spoken line
+        const on = (t, a, d = .35) => ease(clamp((t - a) / d, 0, 1));
+
+        // ── the board (lit and complete on frame 0: the viewer hunts from the first frame) ──
+        const plus = DIG.join(" + ");
+        document.getElementById("bd").innerHTML = `
+          <div class="head">Born 29 · 11 · 1995</div>
+          <div class="item" id="L1"><div class="lab"><i>1</i>Moolank</div>
+            <div class="row" id="r1"><span class="hl"></span>29 → 2 + 9 = ${MC[1]} → 1 + 1 = ${MC[2]} · ${PL[MC[2]]}</div></div>
+          <div class="item" id="L2"><div class="lab"><i>2</i>Bhagyank</div>
+            <div class="row" id="r2a"><span class="hl"></span>${plus} = <span id="w36">${N.wrongSum}</span></div>
+            <div class="row" id="r2b"><span class="hl"></span><span id="wchain">${WC[0]} → 3 + 6 = ${WC[1]} · <span id="wmars">${PL[WC[1]]}</span></span></div>
+            <div class="row" id="r2c" style="height:104px"></div></div>
+          <div class="item" id="L3"><div class="lab"><i>3</i>Together</div>
+            <div class="row" id="r3"><span class="hl"></span>${PL[MC[2]]} + <span id="w3mars">${PL[WC[1]]}</span></div></div>`;
+        const bd = document.getElementById("bd");
+        const add = (html) => { const d = document.createElement("div"); d.innerHTML = html; const el = d.firstElementChild; bd.appendChild(el); return el; };
+        const box = (id) => { const r = document.getElementById(id), b = bd.getBoundingClientRect(), s = 2; // #canvas scale
+          const q = r.getBoundingClientRect(); return { x: (q.left - b.left) / s, y: (q.top - b.top) / s, w: q.width / s, h: q.height / s }; };
+
+        // red marks are placed after fonts load (positions depend on the handwriting face)
+        let M = null;
+        function place() {
+          bd.querySelectorAll(".rm,.strike,svg.draw,.tick").forEach((n) => n.remove());
+          const c36 = box("w36"), wch = box("wchain"), m3 = box("w3mars"), r1 = box("r1"), r3 = box("r3");
+          const ell = add(`<svg class="draw" style="left:${c36.x - 26}px;top:${c36.y - 6}px;width:${c36.w + 52}px;height:${c36.h + 12}px" viewBox="0 0 100 100" preserveAspectRatio="none">
+              <path pathLength="1" d="M60 4 C 95 4, 100 50, 92 74 C 82 100, 18 100, 6 70 C -4 40, 20 2, 66 8"/></svg>`);
+          const eq37 = add(`<div class="rm" style="left:${c36.x - 4}px;top:${c36.y - c36.h - 18}px;font-size:92px">37</div>`);
+          const st = add(`<div class="strike" style="left:${wch.x - 8}px;top:${wch.y + wch.h * .52}px;width:${wch.w + 16}px"></div>`);
+          const r2c = box("r2c"); const fix = add(`<div class="rm" style="left:${r2c.x + 82}px;top:${r2c.y - 8}px;font-size:96px">${BC.join(" → ")} · ${PL[BC.at(-1)]}</div>`);
+          const st3 = add(`<div class="strike" style="left:${m3.x - 6}px;top:${m3.y + m3.h * .52}px;width:${m3.w + 12}px"></div>`);
+          const sun3 = add(`<div class="rm" style="left:${m3.x + m3.w + 26}px;top:${m3.y - 16}px;font-size:88px">${PL[BC.at(-1)]}</div>`);
+          const tk1 = add(`<div class="tick" style="left:${r1.x + r1.w + 14}px;top:${r1.y - 20}px">✓</div>`);
+          M = { ell: ell.querySelector("path"), eq37, st, fix, st3, sun3, tk1 };
+        }
+        place();
+
+        const HL = { r1: [at("s2", 0), at("s2", 1)], r2a: [at("s3", 0), at("s3", .62)], r2b: [at("s3", .55), at("s3", 1)], r3: [at("s5", -1.1), at("s5", 0)] };
+        const hl = Object.fromEntries(Object.keys(HL).map((k) => [k, document.getElementById(k).querySelector(".hl")]));
+
+        // ── top text: one card per beat. Frame 0 = the hook, fully lit. ──
+        const T = [
+          [0, at("s2", 0), `<div class="t1">One line on this board is <span class="red">wrong</span>.</div><div class="t2">Find it before the red pen does.</div>`],
+          [at("s2", 0), at("s3", 0), `<div class="t1">Line <span class="blue">1</span>: the Moolank</div><div class="t2">The day you were born, added up.</div>`],
+          [at("s3", 0), at("s5", 0), `<div class="t1">Line <span class="blue">2</span>: the Bhagyank</div><div class="t2">Every digit of the date.</div>`],
+          [at("s5", 0), at("s6", 0), `<div class="t1">Found it?</div><div class="t2">Pause if you need to.</div>`],
+          [at("s6", 0), at("s7", 0), `<div class="t1">Line <span class="red">2</span>. Add it again.</div><div class="t2">${DIG.join(" + ")} = <b class="red">${SUM}</b></div>`],
+          [at("s7", 0), at("s8", 0), `<div class="t1">Bhagyank ${BC.at(-1)}. <span class="red">The ${PL[BC.at(-1)]}.</span></div><div class="t2">Not ${PL[WC.at(-1)]}.</div>`],
+          [at("s8", 0), at("s9", 0), `<div class="t1">One digit. A different planet.</div><div class="t2">Maybe that's why the number someone gave you never felt like yours.</div>`],
+          [at("s9", 0), DUR + 1, `<div class="t1">Comment the line you caught.</div>`],
+        ];
+        const topEl = document.getElementById("top");
+        const tts = T.map(([a, b, h]) => { const d = document.createElement("div"); d.className = "tt"; d.innerHTML = h; topEl.appendChild(d); return { a, b, d }; });
+
+        const endEl = document.getElementById("end");
+        endEl.innerHTML = `<div class="k">Every digit, added up for you</div><div class="u">numevix.com/${N.moolank}</div><div class="c">Your Moolank, your Bhagyank, free.</div>`;
+        const countEl = document.getElementById("count");
+        const C0 = at("s5", .2), C1 = seg.s6.start;   // the countdown fills the beat after "Found it?"
+
+        // fit loop: shrink any line that runs past its box
+        function fit() {
+          for (const el of document.querySelectorAll(".t1,.t2,.row,.head,#end .u")) {
+            el.style.fontSize = ""; let fs = parseFloat(getComputedStyle(el).fontSize);
+            const max = el.classList.contains("row") ? 892 - 82 : el.closest("#end") ? 900 : 940;
+            while (el.scrollWidth > max && fs > 24) { fs -= 2; el.style.fontSize = fs + "px"; }
+          }
+        }
+
+        function render(t) {
+          // top text: a hard cut between beats, never an empty frame (V66 cut rule)
+          for (const x of tts) { const vis = t >= x.a && t < x.b; x.d.style.opacity = vis ? "1" : "0";
+            x.d.style.transform = `translateY(${vis && x.a > 0 ? (1 - on(t, x.a, .3)) * 18 : 0}px)`; }
+          for (const [k, [a, b]] of Object.entries(HL)) { const k1 = on(t, a, .4) * (1 - on(t, b, .3)); hl[k].style.transform = `scaleX(${k1})`; }
+          // countdown 3·2·1
+          const cv = t >= C0 && t < C1; countEl.style.opacity = cv ? "1" : "0";
+          if (cv) { const n = 3 - Math.floor(((t - C0) / (C1 - C0)) * 3); countEl.textContent = String(clamp(n, 1, 3)); }
+          // the red pen
+          if (M) {
+            { const k = on(t, at("s6", 0), .55); M.ell.style.strokeDashoffset = String(1 - k); M.ell.style.opacity = k > 0 ? "1" : "0"; }
+            M.eq37.style.opacity = String(on(t, at("s6", .78), .3));
+            M.tk1.style.opacity = String(on(t, at("s6", .05), .3));
+            M.st.style.transform = `scaleX(${on(t, at("s7", 0), .45)})`;
+            M.fix.style.opacity = String(on(t, at("s7", .1), .35));
+            M.st3.style.transform = `scaleX(${on(t, at("s7", .62), .35)})`;
+            M.sun3.style.opacity = String(on(t, at("s7", .7), .3));
+          }
+          endEl.style.opacity = String(on(t, at("s9", 0), .35));
+          endEl.style.transform = `translateY(${(1 - on(t, at("s9", 0), .35)) * 40}px)`;
+        }
+
+        const clock = { t: 0 };
+        const tl = gsap.timeline({ paused: true });
+        tl.to(clock, { t: DUR, duration: DUR, ease: "none", onUpdate: () => render(clock.t) }, 0);
+        fit(); render(0);
+        if (document.fonts) document.fonts.ready.then(() => { fit(); place(); render(clock.t); });
+        window.__timelines["v89reel"] = tl;
+      })();
+    </script>
+  </body>
+</html>

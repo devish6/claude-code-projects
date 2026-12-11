@@ -171,3 +171,14 @@ tiktok-ai-avatar/v88-vedic-grid-long/thumbnail/snapshots/
 !tiktok-ai-avatar/v88-vedic-grid-long/YOUTUBE.md
 !tiktok-ai-avatar/v88-vedic-grid-long/V88.srt
 tiktok-ai-avatar/v88-vedic-grid-long/script/sfx_cues.json
+
+# V89 reel (first /numvids reel on the long-form pipeline): only scripts, composition html, captions, srt
+tiktok-ai-avatar/v89-spot-the-mistake/*
+!tiktok-ai-avatar/v89-spot-the-mistake/script/
+!tiktok-ai-avatar/v89-spot-the-mistake/composition/
+tiktok-ai-avatar/v89-spot-the-mistake/composition/assets/
+tiktok-ai-avatar/v89-spot-the-mistake/composition/snapshots/
+tiktok-ai-avatar/v89-spot-the-mistake/script/sfx_cues.json
+!tiktok-ai-avatar/v89-spot-the-mistake/CAPTION.md
+!tiktok-ai-avatar/v89-spot-the-mistake/CAPTION-TIKTOK.md
+!tiktok-ai-avatar/v89-spot-the-mistake/V89.srt

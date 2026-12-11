@@ -1,0 +1,44 @@
+[
+ {
+  "ch": "reel",
+  "id": "h1",
+  "text": "One line on this board is wrong. Find it before the red pen does."
+ },
+ {
+  "ch": "reel",
+  "id": "s2",
+  "text": "Line one. Moolank: two plus nine is eleven. One plus one is two. The Moon."
+ },
+ {
+  "ch": "reel",
+  "id": "s3",
+  "text": "Line two. Bhagyank: add up every digit. Thirty-six. Three plus six is nine. Mars."
+ },
+ {
+  "ch": "reel",
+  "id": "s5",
+  "text": "Found it?",
+  "pause_after": 2.0
+ },
+ {
+  "ch": "reel",
+  "id": "s6",
+  "text": "Line two. Two, nine, one, one, one, nine, nine, five. That's thirty-seven, not thirty-six."
+ },
+ {
+  "ch": "reel",
+  "id": "s7",
+  "text": "Thirty-seven, ten, one. Bhagyank one. The Sun, not Mars."
+ },
+ {
+  "ch": "reel",
+  "id": "s8",
+  "text": "One digit, and a different planet. Maybe that's why the number someone gave you never felt like yours."
+ },
+ {
+  "ch": "reel",
+  "id": "s9",
+  "text": "Every digit, added up for you, at numevix dot com, slash two. Comment the line you caught.",
+  "seed": 303
+ }
+]

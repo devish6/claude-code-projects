@@ -1,0 +1,35 @@
+{
+ "dob": "29 11 1995",
+ "digits": [
+  2,
+  9,
+  1,
+  1,
+  1,
+  9,
+  9,
+  5
+ ],
+ "sum": 37,
+ "moolankChain": [
+  29,
+  11,
+  2
+ ],
+ "moolank": 2,
+ "moolankPlanet": "Moon",
+ "bhagyankChain": [
+  37,
+  10,
+  1
+ ],
+ "bhagyank": 1,
+ "bhagyankPlanet": "Sun",
+ "wrongSum": 36,
+ "wrongChain": [
+  36,
+  9
+ ],
+ "wrongBhagyank": 9,
+ "wrongPlanet": "Mars"
+}

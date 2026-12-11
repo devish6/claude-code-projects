@@ -1,0 +1,68 @@
+{
+ "total": 43.711,
+ "segments": [
+  {
+   "id": "h1",
+   "ch": "reel",
+   "start": 0.15,
+   "dur": 3.964,
+   "text": "One line on this board is wrong. Find it before the red pen does."
+  },
+  {
+   "id": "s2",
+   "ch": "reel",
+   "start": 4.394,
+   "dur": 5.459,
+   "text": "Line one. Moolank: two plus nine is eleven. One plus one is two. The Moon."
+  },
+  {
+   "id": "s3",
+   "ch": "reel",
+   "start": 10.133,
+   "dur": 6.192,
+   "text": "Line two. Bhagyank: add up every digit. Thirty-six. Three plus six is nine. Mars."
+  },
+  {
+   "id": "s5",
+   "ch": "reel",
+   "start": 16.605,
+   "dur": 0.967,
+   "text": "Found it?"
+  },
+  {
+   "id": "s6",
+   "ch": "reel",
+   "start": 19.852,
+   "dur": 5.112,
+   "text": "Line two. Two, nine, one, one, one, nine, nine, five. That's thirty-seven, not thirty-six."
+  },
+  {
+   "id": "s7",
+   "ch": "reel",
+   "start": 25.244,
+   "dur": 4.753,
+   "text": "Thirty-seven, ten, one. Bhagyank one. The Sun, not Mars."
+  },
+  {
+   "id": "s8",
+   "ch": "reel",
+   "start": 30.277,
+   "dur": 4.941,
+   "text": "One digit, and a different planet. Maybe that's why the number someone gave you never felt like yours."
+  },
+  {
+   "id": "s9",
+   "ch": "reel",
+   "start": 35.498,
+   "dur": 6.012,
+   "text": "Every digit, added up for you, at numevix dot com, slash two. Comment the line you caught."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "reel",
+   "start": 0.0,
+   "card": null
+  }
+ ]
+}
